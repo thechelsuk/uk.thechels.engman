@@ -75,6 +75,9 @@ main{max-width:1180px;margin:0 auto;padding:0 1.25rem}
 .site-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.8rem 1.5rem;padding:2rem 1.25rem;background:var(--ink);color:#d8f3f0;font-size:.9rem}
 .site-footer .brand{color:#fff;font-size:1rem}
 .footer-links{display:flex;gap:1rem}
+.listing{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem 1rem;flex-basis:100%;margin:0}
+.listing a{display:inline-block}
+.listing img{display:block}
 @media (max-width:760px){
   .hero{grid-template-columns:1fr;padding-top:1rem}
   .header-links a:not(.header-cta){display:none}
