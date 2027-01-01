@@ -49,7 +49,7 @@ Free to download. Annual subscription £3.99 a year, or lifetime access £14.99 
 
 ## Private by design
 
-No account needed. Read the [privacy policy](https://thechels.uk/app/privacy).
+No account needed. Read the [privacy policy](https://privacy.thechels.uk/).
 
 ## Requirements
 
